@@ -55,6 +55,17 @@
     - goudry.nicolas@gmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: sou
+  visiblename: sou
+  version: 0.2.0
+  origversion: null
+  status: newest
+  summary: Tool for exploring files in container image layers
+  maintainers:
+    - goudry.nicolas@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: sou
   visiblename: sou
